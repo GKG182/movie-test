@@ -41,19 +41,7 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script>
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./sw_offline.js').then(function(reg) {
-      console.log('Offline SW registered');
-      // Reload once SW is active so it can intercept requests
-      if (!navigator.serviceWorker.controller) {
-        navigator.serviceWorker.addEventListener('controllerchange', () => {
-          window.location.reload();
-        });
-      }
-    });
-  }
-</script>
+  
 <script src="flutter_bootstrap.js" async></script>
 
 
